@@ -22,6 +22,8 @@ I teach coding to kids. I build backend and AI projects in public.
 
 ## Writing
 - [I built an AI teaching assistant, and it found gaps in my own teaching material](https://dev.to/gunjan-redu/i-built-an-ai-teaching-assistant-and-it-found-gaps-in-my-own-teaching-material-g19)
+- [I built an AI grader for my students' homework. Here's what it taught me.](https://dev.to/gunjan-redu/i-built-an-ai-grader-for-my-students-homework-heres-what-it-taught-me-5e1i)
 - [What building an API aggregator taught me about calling other people's APIs](https://dev.to/gunjan-redu/what-building-an-api-aggregator-taught-me-about-calling-other-peoples-apis-47ll)
 
-Currently learning: AI agents and tool calling — building a homework grader agent next. 
+Currently building: **[Homework Hub](https://github.com/Gunjan-redu/homework-hub)** — a homework platform for
+one-on-one coding classes, with the grader as its AI engine. Learning SQL and data modelling along the way.
