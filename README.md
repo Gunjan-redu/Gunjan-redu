@@ -8,6 +8,11 @@ I teach coding to kids. I build backend and AI projects in public.
   **[Live demo](https://ai-teaching-assistant-d2tw.onrender.com/)** ·
   **[Blog post](https://dev.to/gunjan-redu/i-built-an-ai-teaching-assistant-and-it-found-gaps-in-my-own-teaching-material-g19)**
   — *FastAPI · pgvector · Voyage AI · Claude · deployed on Render + Supabase*
+- **[Homework Grader](https://github.com/Gunjan-redu/homework-grader)** — an AI agent that grades kids' Python
+  homework against a rubric: runs their code with tools, writes kind, encouraging feedback.
+  Used with a real student.
+  **[Blog post](https://dev.to/gunjan-redu/i-built-an-ai-grader-for-my-students-homework-heres-what-it-taught-me-5e1i)**
+  — *Claude tool use · Python · subprocess isolation*
 - **[Patient Management API](https://github.com/Gunjan-redu/patient-management-api)** — FastAPI + PostgreSQL, JWT auth,
   Alembic migrations
 - **[API Aggregator](https://github.com/Gunjan-redu/api-aggregator)** — combines weather, currency & news APIs;
